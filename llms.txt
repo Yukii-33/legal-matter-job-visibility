@@ -1,0 +1,19 @@
+# legal-matter-job-visibility
+
+> Rust service that connects legal matter intake, signed delivery, and deadline follow-up with queue and cron observability.
+
+## What this repository proves
+
+User outcome: A runnable legal matter workflow that makes stalled jobs, dead letters, and captured errors queryable with one key.
+Use case: legal-job-failure-visibility
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: rust
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `BASE_URL: &str = "https://api.infrai.cc"`
+
+Infrai capabilities used: cron.create, queue.publish, queue.consume, queue.ack, queue.dlq.list, errors.capture, errors.groups
+Runnable entry points: `src/main.rs`
+Verification sources: README.md local verification
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
